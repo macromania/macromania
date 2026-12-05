@@ -12,6 +12,9 @@ I’m also an enthusiast of go-karting and racing, enjoying the precision and qu
 
 ### AI
 
+[Canga Skills](https://github.com/macromania/agentop)  
+Agent Skills for planning, implementing and orchestrating work with coding agents.
+
 [AgentOp](https://github.com/macromania/agentop)  
 Outcome-focused parallel agent desktop application that replaces chat-driven AI workflows with a goal-first model.
 
