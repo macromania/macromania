@@ -12,8 +12,11 @@ I’m also an enthusiast of go-karting and racing, enjoying the precision and qu
 
 ### AI
 
-[Canga Skills](https://github.com/macromania/agentop)  
+[Canga Skills](https://github.com/macromania/canga-skills)  
 Agent Skills for planning, implementing and orchestrating work with coding agents.
+
+[Talk Pilot](https://github.com/macromania/talk-pilot)  
+Talk to GitHub Copilot CLI, types your request through multiplexer, and reads the reply aloud
 
 [AgentOp](https://github.com/macromania/agentop)  
 Outcome-focused parallel agent desktop application that replaces chat-driven AI workflows with a goal-first model.
